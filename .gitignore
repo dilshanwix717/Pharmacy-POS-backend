@@ -1,0 +1,12 @@
+node_modules
+.env
+logs
+config/token.json
+config/client_secret.json
+src/config/token.json
+src/config/client_secret.json
+src/etc/secrets/*
+src/etc/secrets/client_secret.json
+src/etc/secrets/token.json
+uploads/*
+uploads

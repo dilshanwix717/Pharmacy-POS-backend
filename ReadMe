@@ -1,0 +1,10 @@
+# Instructions for Setting Up Google Drive Integration
+
+1. **First, run the following command to generate the token:**
+   `node src/scripts/generateToken`
+    - then go to the link and get access to your account, since this is developing set the test user email first in order to access
+    - add the final code from the url it's mentions as code=.... until &scope=....
+    - **Only** Copy Paste the code =__.....__ (after equel mark)
+2. Save the code from the URL to the terminal
+3. Then run as normal: `npm run dev`
+4. **create a Branch first** to generate the Branch Folder in the google drive to save prescriptions.
